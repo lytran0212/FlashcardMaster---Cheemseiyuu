@@ -1,7 +1,8 @@
-modules = ["nodejs-20"]
+modules = ["nodejs-20", "python-3.11"]
 
 [nix]
 channel = "stable-24_05"
+packages = ["freetype", "lcms2", "libGL", "libimagequant", "libjpeg", "libtiff", "libwebp", "libxcrypt", "openjpeg", "portaudio", "scrot", "tcl", "tk", "xvfb-run", "zlib"]
 
 [workflows]
 runButton = "Project"
@@ -19,6 +20,10 @@ args = "FlashcardApp"
 task = "workflow.run"
 args = "electron_app"
 
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "PythonFlashcardApp"
+
 [[workflows.workflow]]
 name = "FlashcardApp"
 author = "agent"
@@ -35,6 +40,14 @@ author = "agent"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "npx electron-forge start"
+
+[[workflows.workflow]]
+name = "PythonFlashcardApp"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "python run.py"
 
 [deployment]
 run = ["sh", "-c", "npm install && npm install electron electron-store fluent-ffmpeg bootstrap react-bootstrap react react-dom && npx electron ."]
