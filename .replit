@@ -1,0 +1,40 @@
+modules = ["nodejs-20"]
+
+[nix]
+channel = "stable-24_05"
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "FlashcardApp"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "electron_app"
+
+[[workflows.workflow]]
+name = "FlashcardApp"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm install && npm install electron electron-store fluent-ffmpeg bootstrap react-bootstrap react react-dom && npx electron ."
+waitForPort = 5000
+
+[[workflows.workflow]]
+name = "electron_app"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npx electron-forge start"
+
+[deployment]
+run = ["sh", "-c", "npm install && npm install electron electron-store fluent-ffmpeg bootstrap react-bootstrap react react-dom && npx electron ."]
