@@ -1,0 +1,1007 @@
+{
+  "summary": {
+    "total_patterns": 7,
+    "total_content_types": 9,
+    "max_depth": 9,
+    "min_depth": 3
+  },
+  "patterns": {
+    "dict->list->dict->dict->primitive": {
+      "count": 15543,
+      "sample_kanji": [
+        "ヽ",
+        "仝",
+        "々",
+        "ノマ",
+        "○"
+      ],
+      "avg_depth": 6.175834780930322,
+      "content_types": [
+        "glossary",
+        "references",
+        "infoGlossary",
+        "antonyms",
+        "sourceLanguages",
+        "refGlosses",
+        "notes",
+        "examples"
+      ]
+    },
+    "dict->dict->dict->primitive": {
+      "count": 32641,
+      "sample_kanji": [
+        "ヾ",
+        "ゝ",
+        "ゞ",
+        "〃",
+        "〃"
+      ],
+      "avg_depth": 3.0,
+      "content_types": [
+        "infoGlossary",
+        "glossary"
+      ]
+    },
+    "dict->dict->list->dict->list->dict->primitive": {
+      "count": 8812,
+      "sample_kanji": [
+        "〃",
+        "〃",
+        "ＣＤプレーヤー",
+        "ＣＤプレイヤー",
+        "馬酔木"
+      ],
+      "avg_depth": 7.0,
+      "content_types": [
+        "formsTable"
+      ]
+    },
+    "dict->list->dict->list->dict->primitive": {
+      "count": 27878,
+      "sample_kanji": [
+        "○",
+        "○",
+        "○",
+        "〇",
+        "〇"
+      ],
+      "avg_depth": 6.155319606858455,
+      "content_types": [
+        "glossary",
+        "references",
+        "infoGlossary",
+        "antonyms",
+        "sourceLanguages",
+        "refGlosses",
+        "notes",
+        "examples"
+      ]
+    },
+    "dict->dict->list->dict->primitive": {
+      "count": 29148,
+      "sample_kanji": [
+        "Ｏバック",
+        "Ｔバック",
+        "阿吽の呼吸",
+        "あうんの呼吸",
+        "あかん"
+      ],
+      "avg_depth": 4.0,
+      "content_types": [
+        "glossary"
+      ]
+    },
+    "dict->dict->list->primitive_str": {
+      "count": 5417,
+      "sample_kanji": [
+        "あ・うんの呼吸",
+        "あかーん",
+        "アッという間に",
+        "アッと言う間に",
+        "あっとゆう間に"
+      ],
+      "avg_depth": 4.189034520952557,
+      "content_types": []
+    },
+    "dict->dict->dict->list->dict->primitive": {
+      "count": 1,
+      "sample_kanji": [
+        "火傷"
+      ],
+      "avg_depth": 6.0,
+      "content_types": [
+        "infoGlossary"
+      ]
+    }
+  },
+  "content_types": {
+    "references": 9547,
+    "refGlosses": 10263,
+    "glossary": 105194,
+    "infoGlossary": 888,
+    "formsTable": 8812,
+    "notes": 4274,
+    "examples": 31109,
+    "sourceLanguages": 2808,
+    "antonyms": 736
+  },
+  "depth_distribution": {
+    "7": 18252,
+    "3": 32641,
+    "8": 959,
+    "6": 30467,
+    "4": 35536,
+    "5": 1521,
+    "9": 64
+  },
+  "sample_data": {
+    "dict->list->dict->dict->primitive": [
+      {
+        "kanji": "ヽ",
+        "definition": {
+          "content": [
+            {
+              "content": {
+                "content": "repetition mark in katakana",
+                "tag": "li"
+              },
+              "data": {
+                "content": "glossary"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "circle"
+              },
+              "tag": "ul"
+            },
+            {
+              "content": {
+                "content": [
+                  "see: ",
+                  {
+                    "content": "一の字点",
+                    "href": "?query=一の字点&wildcards=off",
+                    "lang": "ja",
+                    "tag": "a"
+                  },
+                  {
+                    "content": " kana iteration mark",
+                    "data": {
+                      "content": "refGlosses"
+                    },
+                    "style": {
+                      "fontSize": "65%",
+                      "verticalAlign": "middle"
+                    },
+                    "tag": "span"
+                  }
+                ],
+                "tag": "li"
+              },
+              "data": {
+                "content": "references"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "'➡️ '"
+              },
+              "tag": "ul"
+            }
+          ],
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:0:0"
+      },
+      {
+        "kanji": "仝",
+        "definition": {
+          "content": [
+            {
+              "content": {
+                "content": "\"as above\" mark",
+                "tag": "li"
+              },
+              "data": {
+                "content": "glossary"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "circle"
+              },
+              "tag": "ul"
+            },
+            {
+              "content": {
+                "content": [
+                  "see: ",
+                  {
+                    "content": "同上",
+                    "href": "?query=同上&wildcards=off",
+                    "lang": "ja",
+                    "tag": "a"
+                  },
+                  {
+                    "content": " same as above; ditto; ibid.",
+                    "data": {
+                      "content": "refGlosses"
+                    },
+                    "style": {
+                      "fontSize": "65%",
+                      "verticalAlign": "middle"
+                    },
+                    "tag": "span"
+                  }
+                ],
+                "tag": "li"
+              },
+              "data": {
+                "content": "references"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "'➡️ '"
+              },
+              "tag": "ul"
+            }
+          ],
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:8:0"
+      },
+      {
+        "kanji": "々",
+        "definition": {
+          "content": [
+            {
+              "content": {
+                "content": "kanji repetition mark",
+                "tag": "li"
+              },
+              "data": {
+                "content": "infoGlossary"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "'ℹ️ '"
+              },
+              "tag": "ul"
+            },
+            {
+              "content": {
+                "content": [
+                  "see: ",
+                  {
+                    "content": "同の字点",
+                    "href": "?query=同の字点&wildcards=off",
+                    "lang": "ja",
+                    "tag": "a"
+                  },
+                  {
+                    "content": " kanji iteration mark",
+                    "data": {
+                      "content": "refGlosses"
+                    },
+                    "style": {
+                      "fontSize": "65%",
+                      "verticalAlign": "middle"
+                    },
+                    "tag": "span"
+                  }
+                ],
+                "tag": "li"
+              },
+              "data": {
+                "content": "references"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "'➡️ '"
+              },
+              "tag": "ul"
+            }
+          ],
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:9:0"
+      }
+    ],
+    "dict->dict->dict->primitive": [
+      {
+        "kanji": "ヾ",
+        "definition": {
+          "content": {
+            "content": {
+              "content": "voiced repetition mark in katakana",
+              "tag": "li"
+            },
+            "data": {
+              "content": "infoGlossary"
+            },
+            "lang": "en",
+            "style": {
+              "listStyleType": "'ℹ️ '"
+            },
+            "tag": "ul"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:1:0"
+      },
+      {
+        "kanji": "ゝ",
+        "definition": {
+          "content": {
+            "content": {
+              "content": "repetition mark in hiragana",
+              "tag": "li"
+            },
+            "data": {
+              "content": "infoGlossary"
+            },
+            "lang": "en",
+            "style": {
+              "listStyleType": "'ℹ️ '"
+            },
+            "tag": "ul"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:2:0"
+      },
+      {
+        "kanji": "ゞ",
+        "definition": {
+          "content": {
+            "content": {
+              "content": "voiced repetition mark in hiragana",
+              "tag": "li"
+            },
+            "data": {
+              "content": "infoGlossary"
+            },
+            "lang": "en",
+            "style": {
+              "listStyleType": "'ℹ️ '"
+            },
+            "tag": "ul"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:3:0"
+      }
+    ],
+    "dict->dict->list->dict->list->dict->primitive": [
+      {
+        "kanji": "〃",
+        "definition": {
+          "content": {
+            "content": [
+              {
+                "content": [
+                  {
+                    "content": "",
+                    "tag": "th"
+                  },
+                  {
+                    "content": "〃",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "th"
+                  }
+                ],
+                "tag": "tr"
+              },
+              {
+                "content": [
+                  {
+                    "content": "おなじ",
+                    "style": {
+                      "textAlign": "left"
+                    },
+                    "tag": "th"
+                  },
+                  {
+                    "content": "㊒",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "td"
+                  }
+                ],
+                "tag": "tr"
+              },
+              {
+                "content": [
+                  {
+                    "content": "おなじく",
+                    "style": {
+                      "textAlign": "left"
+                    },
+                    "tag": "th"
+                  },
+                  {
+                    "content": "㊒",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "td"
+                  }
+                ],
+                "tag": "tr"
+              }
+            ],
+            "data": {
+              "content": "formsTable"
+            },
+            "tag": "table"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:5:0"
+      },
+      {
+        "kanji": "〃",
+        "definition": {
+          "content": {
+            "content": [
+              {
+                "content": [
+                  {
+                    "content": "",
+                    "tag": "th"
+                  },
+                  {
+                    "content": "〃",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "th"
+                  }
+                ],
+                "tag": "tr"
+              },
+              {
+                "content": [
+                  {
+                    "content": "おなじ",
+                    "style": {
+                      "textAlign": "left"
+                    },
+                    "tag": "th"
+                  },
+                  {
+                    "content": "㊒",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "td"
+                  }
+                ],
+                "tag": "tr"
+              },
+              {
+                "content": [
+                  {
+                    "content": "おなじく",
+                    "style": {
+                      "textAlign": "left"
+                    },
+                    "tag": "th"
+                  },
+                  {
+                    "content": "㊒",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "td"
+                  }
+                ],
+                "tag": "tr"
+              }
+            ],
+            "data": {
+              "content": "formsTable"
+            },
+            "tag": "table"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:7:0"
+      },
+      {
+        "kanji": "ＣＤプレーヤー",
+        "definition": {
+          "content": {
+            "content": [
+              {
+                "content": [
+                  {
+                    "content": "",
+                    "tag": "th"
+                  },
+                  {
+                    "content": "ＣＤプレーヤー",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "th"
+                  },
+                  {
+                    "content": "ＣＤプレイヤー",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "th"
+                  }
+                ],
+                "tag": "tr"
+              },
+              {
+                "content": [
+                  {
+                    "content": "シーディープレーヤー",
+                    "style": {
+                      "textAlign": "left"
+                    },
+                    "tag": "th"
+                  },
+                  {
+                    "content": "★",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "td"
+                  },
+                  {
+                    "content": "",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "td"
+                  }
+                ],
+                "tag": "tr"
+              },
+              {
+                "content": [
+                  {
+                    "content": "シーディープレイヤー",
+                    "style": {
+                      "textAlign": "left"
+                    },
+                    "tag": "th"
+                  },
+                  {
+                    "content": "",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "td"
+                  },
+                  {
+                    "content": "㊒",
+                    "style": {
+                      "textAlign": "center"
+                    },
+                    "tag": "td"
+                  }
+                ],
+                "tag": "tr"
+              }
+            ],
+            "data": {
+              "content": "formsTable"
+            },
+            "tag": "table"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:27:0"
+      }
+    ],
+    "dict->list->dict->list->dict->primitive": [
+      {
+        "kanji": "○",
+        "definition": {
+          "content": [
+            {
+              "content": [
+                {
+                  "content": "\"correct\"",
+                  "tag": "li"
+                },
+                {
+                  "content": "\"good\"",
+                  "tag": "li"
+                }
+              ],
+              "data": {
+                "content": "glossary"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "circle"
+              },
+              "tag": "ul"
+            },
+            {
+              "content": {
+                "content": "when marking a test, homework, etc.",
+                "tag": "li"
+              },
+              "data": {
+                "content": "notes"
+              },
+              "lang": "ja",
+              "style": {
+                "listStyleType": "'📝 '"
+              },
+              "tag": "ul"
+            },
+            {
+              "content": {
+                "content": [
+                  "see: ",
+                  {
+                    "content": "二重丸",
+                    "href": "?query=二重丸&wildcards=off",
+                    "lang": "ja",
+                    "tag": "a"
+                  },
+                  {
+                    "content": " double circle (indicating \"very good\" on a piece of school work)",
+                    "data": {
+                      "content": "refGlosses"
+                    },
+                    "style": {
+                      "fontSize": "65%",
+                      "verticalAlign": "middle"
+                    },
+                    "tag": "span"
+                  }
+                ],
+                "tag": "li"
+              },
+              "data": {
+                "content": "references"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "'➡️ '"
+              },
+              "tag": "ul"
+            }
+          ],
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:14:0"
+      },
+      {
+        "kanji": "○",
+        "definition": {
+          "content": [
+            {
+              "content": [
+                {
+                  "content": "*",
+                  "tag": "li"
+                },
+                {
+                  "content": "_",
+                  "tag": "li"
+                }
+              ],
+              "data": {
+                "content": "glossary"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "circle"
+              },
+              "tag": "ul"
+            },
+            {
+              "content": {
+                "content": "placeholder used to censor individual characters or indicate a space to be filled in",
+                "tag": "li"
+              },
+              "data": {
+                "content": "notes"
+              },
+              "lang": "ja",
+              "style": {
+                "listStyleType": "'📝 '"
+              },
+              "tag": "ul"
+            },
+            {
+              "content": {
+                "content": [
+                  "see: ",
+                  {
+                    "content": "〇〇",
+                    "href": "?query=〇〇&wildcards=off",
+                    "lang": "ja",
+                    "tag": "a"
+                  },
+                  {
+                    "content": " 1. symbol used as a placeholder (either because a number of other words could be used in that position, or because of censorship)",
+                    "data": {
+                      "content": "refGlosses"
+                    },
+                    "style": {
+                      "fontSize": "65%",
+                      "verticalAlign": "middle"
+                    },
+                    "tag": "span"
+                  }
+                ],
+                "tag": "li"
+              },
+              "data": {
+                "content": "references"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "'➡️ '"
+              },
+              "tag": "ul"
+            }
+          ],
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:15:0"
+      },
+      {
+        "kanji": "○",
+        "definition": {
+          "content": [
+            {
+              "content": [
+                {
+                  "content": "period",
+                  "tag": "li"
+                },
+                {
+                  "content": "full stop",
+                  "tag": "li"
+                }
+              ],
+              "data": {
+                "content": "glossary"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "circle"
+              },
+              "tag": "ul"
+            },
+            {
+              "content": {
+                "content": [
+                  "see: ",
+                  {
+                    "content": "句点",
+                    "href": "?query=句点&wildcards=off",
+                    "lang": "ja",
+                    "tag": "a"
+                  },
+                  {
+                    "content": " period; full stop",
+                    "data": {
+                      "content": "refGlosses"
+                    },
+                    "style": {
+                      "fontSize": "65%",
+                      "verticalAlign": "middle"
+                    },
+                    "tag": "span"
+                  }
+                ],
+                "tag": "li"
+              },
+              "data": {
+                "content": "references"
+              },
+              "lang": "en",
+              "style": {
+                "listStyleType": "'➡️ '"
+              },
+              "tag": "ul"
+            }
+          ],
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:16:0"
+      }
+    ],
+    "dict->dict->list->dict->primitive": [
+      {
+        "kanji": "Ｏバック",
+        "definition": {
+          "content": {
+            "content": [
+              {
+                "content": "O-back",
+                "tag": "li"
+              },
+              {
+                "content": "skirt with peek-a-boo hole in rump",
+                "tag": "li"
+              }
+            ],
+            "data": {
+              "content": "glossary"
+            },
+            "lang": "en",
+            "style": {
+              "listStyleType": "circle"
+            },
+            "tag": "ul"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:31:0"
+      },
+      {
+        "kanji": "Ｔバック",
+        "definition": {
+          "content": {
+            "content": [
+              {
+                "content": "T-back",
+                "tag": "li"
+              },
+              {
+                "content": "bikini thong",
+                "tag": "li"
+              }
+            ],
+            "data": {
+              "content": "glossary"
+            },
+            "lang": "en",
+            "style": {
+              "listStyleType": "circle"
+            },
+            "tag": "ul"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:33:0"
+      },
+      {
+        "kanji": "阿吽の呼吸",
+        "definition": {
+          "content": {
+            "content": [
+              {
+                "content": "the harmonizing, mentally and physically, of two parties engaged in an activity",
+                "tag": "li"
+              },
+              {
+                "content": "singing from the same hymn-sheet",
+                "tag": "li"
+              },
+              {
+                "content": "dancing to the same beat",
+                "tag": "li"
+              }
+            ],
+            "data": {
+              "content": "glossary"
+            },
+            "lang": "en",
+            "style": {
+              "listStyleType": "circle"
+            },
+            "tag": "ul"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:34:0"
+      }
+    ],
+    "dict->dict->list->primitive_str": [
+      {
+        "kanji": "あ・うんの呼吸",
+        "definition": {
+          "content": {
+            "content": [
+              "⟶",
+              {
+                "content": "阿吽の呼吸",
+                "href": "?query=阿吽の呼吸&wildcards=off",
+                "lang": "ja",
+                "tag": "a"
+              }
+            ],
+            "style": {
+              "fontSize": "130%"
+            },
+            "tag": "span"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:38:0"
+      },
+      {
+        "kanji": "あかーん",
+        "definition": {
+          "content": {
+            "content": [
+              "⟶",
+              {
+                "content": "あかん",
+                "href": "?query=あかん&wildcards=off",
+                "lang": "ja",
+                "tag": "a"
+              }
+            ],
+            "style": {
+              "fontSize": "130%"
+            },
+            "tag": "span"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:55:0"
+      },
+      {
+        "kanji": "アッという間に",
+        "definition": {
+          "content": {
+            "content": [
+              "⟶",
+              {
+                "content": "あっという間に",
+                "href": "?query=あっという間に&wildcards=off",
+                "lang": "ja",
+                "tag": "a"
+              }
+            ],
+            "style": {
+              "fontSize": "130%"
+            },
+            "tag": "span"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_1.json:147:0"
+      }
+    ],
+    "dict->dict->dict->list->dict->primitive": [
+      {
+        "kanji": "火傷",
+        "definition": {
+          "content": {
+            "content": {
+              "content": [
+                {
+                  "content": "(figuratively)",
+                  "style": {
+                    "fontStyle": "italic"
+                  },
+                  "tag": "span"
+                },
+                " getting one's fingers burned (e.g. poor investment, mixing with the wrong people)"
+              ],
+              "tag": "li"
+            },
+            "data": {
+              "content": "infoGlossary"
+            },
+            "lang": "en",
+            "style": {
+              "listStyleType": "'ℹ️ '"
+            },
+            "tag": "ul"
+          },
+          "type": "structured-content"
+        },
+        "location": "term_bank_15.json:3997:0"
+      }
+    ]
+  }
+}

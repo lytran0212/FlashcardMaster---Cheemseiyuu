@@ -3,62 +3,57 @@
 
 import os
 import sys
-import subprocess
-import importlib.util
 import tkinter as tk
 from tkinter import messagebox
 
-# Kiểm tra các gói cần thiết
-required_packages = [
-    'pillow',
-    'numpy',
-    'pyautogui',
-    'imageio',
-    'pyscreenrec',
-    'pyaudio'
-]
+# Biến toàn cục để lưu trạng thái pygame
+PYGAME_AVAILABLE = False
+PYGAME_MIXER_AVAILABLE = False
 
-def check_package_installed(package_name):
-    """Kiểm tra xem gói đã được cài đặt chưa"""
-    spec = importlib.util.find_spec(package_name.replace('-', '_').split('>=')[0].split('==')[0])
-    return spec is not None
-
-def install_missing_packages():
-    """Cài đặt các gói còn thiếu"""
-    missing_packages = []
-    for package in required_packages:
-        if not check_package_installed(package):
-            missing_packages.append(package)
+# Thử nhập khẩu pygame và tùy chỉnh cho âm thanh
+try:
+    import pygame
+    pygame.init()
+    PYGAME_AVAILABLE = True
+    print("Pygame initialized successfully")
     
-    if missing_packages:
-        print(f"Installing missing packages: {', '.join(missing_packages)}")
-        try:
-            subprocess.check_call([sys.executable, "-m", "pip", "install"] + missing_packages)
-            return True
-        except Exception as e:
-            print(f"Error installing packages: {e}")
-            return False
-    return True
+    try:
+        pygame.mixer.init()
+        PYGAME_MIXER_AVAILABLE = True
+        print("Pygame mixer initialized successfully - audio playback available")
+    except Exception as mixer_error:
+        print(f"Pygame mixer initialization failed: {mixer_error}")
+        print("Audio playback will be limited to external players")
+        
+except ImportError:
+    print("Pygame not available - will use alternative methods for audio playback")
+except Exception as e:
+    print(f"Failed to initialize pygame: {e}")
 
 if __name__ == "__main__":
-    # Kiểm tra và cài đặt các gói còn thiếu
-    if not install_missing_packages():
-        if tk._default_root is None:
-            root = tk.Tk()
-            root.withdraw()
-        messagebox.showerror("Error", "Failed to install required packages. Please install manually: pip install pillow numpy pyautogui imageio pyscreenrec pyaudio")
-        sys.exit(1)
-    
     # Chạy ứng dụng
     try:
-        from flashcard_app import FlashcardApp
+        from flashcard_app import FlashcardApp, PYGAME_AVAILABLE, PYGAME_MIXER_AVAILABLE
+        # Đặt biến toàn cục cho flashcard_app
+        import flashcard_app
+        flashcard_app.PYGAME_AVAILABLE = PYGAME_AVAILABLE
+        flashcard_app.PYGAME_MIXER_AVAILABLE = PYGAME_MIXER_AVAILABLE
+        
         root = tk.Tk()
         app = FlashcardApp(root)
         root.mainloop()
     except Exception as e:
-        if tk._default_root is None:
-            root = tk.Tk()
-            root.withdraw()
-        messagebox.showerror("Error", f"Failed to start application: {str(e)}")
+        # Hiển thị thông báo lỗi
+        try:
+            # Tạo cửa sổ Tk mới nếu cần
+            error_root = tk.Tk()
+            error_root.withdraw()
+            messagebox.showerror("Error", f"Failed to start application: {str(e)}")
+            error_root.destroy()
+        except:
+            # Hiển thị lỗi trong console nếu không thể tạo cửa sổ thông báo
+            pass
         print(f"Error: {e}")
+        import traceback
+        traceback.print_exc()
         sys.exit(1)
